@@ -17,7 +17,7 @@ from models import (
     PlanResponse, PlanInDB,
     SubscriptionResponse, SubscriptionInDB,
     PaymentTransactionInDB, PaymentTransactionResponse,
-    SettingsResponse, SettingsInDB,
+    SettingsResponse, SettingsInDB, SettingsBase,
     CheckoutRequest
 )
 from auth import (
